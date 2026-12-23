@@ -1,2 +1,16 @@
-# Chengying-TV-Updates
-澄映 TV | Android TV 安裝包與更新清單
+# 澄映 TV
+
+Android TV 安裝包與更新清單。[查看最新發行版](https://github.com/y200778453-design/Chengying-TV-Updates/releases/latest)
+
+| 裝置 | 下載 |
+| --- | --- |
+| 海信等 ARM 電視，支援 32 位元和 64 位元 | [電視版 APK](https://github.com/y200778453-design/Chengying-TV-Updates/releases/latest/download/Chengying-TV-arm.apk) |
+| x86_64 模擬器或需要通用包的裝置 | [通用版 APK](https://github.com/y200778453-design/Chengying-TV-Updates/releases/latest/download/Chengying-TV.apk) |
+
+## 電視更新
+
+從 3.0（版本代碼 24）起，開啟播放器後會自動檢查新版本。看到提示時，進入「我的 → 播放設定 → 檢查與推送更新」下載，核對版本後在系統安裝器確認。也可以在同一選單用手機掃碼推送 APK。
+
+已使用自訂來源的裝置會保留原設定。選「恢復預設更新來源」即可切回本倉庫。早期 3.0（版本代碼 23）可用手機推送覆蓋一次。
+
+[更新清單](https://github.com/y200778453-design/Chengying-TV-Updates/releases/latest/download/update.json) 供播放器讀取。更新包需通過包名、版本與簽章檢查。請保留原應用與設定。
